@@ -231,6 +231,7 @@ Let's solve problems, learn, and grow together! Happy coding! 😊✨
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Juskocode/leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1524-string-matching-in-an-array](https://github.com/Juskocode/leetcode/tree/master/1524-string-matching-in-an-array) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Juskocode/leetcode/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1768-merge-strings-alternately](https://github.com/Juskocode/leetcode/tree/master/1768-merge-strings-alternately) |
 | [1777-determine-if-two-strings-are-close](https://github.com/Juskocode/leetcode/tree/master/1777-determine-if-two-strings-are-close) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Juskocode/leetcode/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Juskocode/leetcode/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -269,6 +270,7 @@ Let's solve problems, learn, and grow together! Happy coding! 😊✨
 | [0392-is-subsequence](https://github.com/Juskocode/leetcode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Juskocode/leetcode/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/Juskocode/leetcode/tree/master/0696-count-binary-substrings) |
+| [1768-merge-strings-alternately](https://github.com/Juskocode/leetcode/tree/master/1768-merge-strings-alternately) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/Juskocode/leetcode/tree/master/1798-max-number-of-k-sum-pairs) |
 | [2216-delete-the-middle-node-of-a-linked-list](https://github.com/Juskocode/leetcode/tree/master/2216-delete-the-middle-node-of-a-linked-list) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/Juskocode/leetcode/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
